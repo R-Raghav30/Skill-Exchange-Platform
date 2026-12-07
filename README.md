@@ -1,3 +1,4 @@
+
 # SkillSwap — Campus Peer-to-Peer Skill Exchange Platform
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
@@ -450,5 +451,4 @@ npx serve . -p 3000
 
 This project is licensed under the [MIT License](LICENSE).
 
-#   S t u d e n t - S k i l l - E x c h a n g e - P l a t f o r m  
- 
+#
